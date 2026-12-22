@@ -1,0 +1,4 @@
+.env
+Structured_Output/.env
+venv/
+__pycache__/
